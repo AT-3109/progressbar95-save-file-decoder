@@ -9,6 +9,7 @@ Credit to [J](https://steamcommunity.com/sharedfiles/filedetails/?id=3808069883)
 Simply run the included python file in the same directory as your save file:
 - `<command> <source file>`
 - e.g. `de savedata.txt`
+
 Optionally, specify an output filename:
 - `<command> <source file> <output file>`
 - e.g. `en mysave.json savedata_new.txt`
